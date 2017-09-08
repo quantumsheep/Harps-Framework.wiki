@@ -1,5 +1,3 @@
-<h1>Routing</h1>
-
 <ul>
 	<li><span style="font-size: 14px;">Configuration in /Config/Routes.php</span></li>
 	<li><span style="font-size: 14px;">Use import : Harps/Core/Route</span></li>
