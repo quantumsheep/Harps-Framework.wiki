@@ -1,4 +1,4 @@
-* Configuration in /Config/Routes.php
+* Configuration in /config/Routes.php
 * Use import : Harps/Core/Route
 
 ## Basic routing :
