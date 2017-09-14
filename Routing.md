@@ -54,7 +54,7 @@ The perfect routing system can't be done without unknown variables, they can be 
 
 ```php
 Route::get('/user/{username}', function($username) {
-    echo $username;
+    return $username;
 });
 ```
 
