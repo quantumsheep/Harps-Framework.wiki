@@ -16,7 +16,7 @@ Here this will redirect to the index function in the DefaultController if we go 
 
 ```php
 Route::get('/hello', function() {
-    echo "Hello world!";
+    return "Hello world!";
 });
 ```
 In this case if we go to the uri /hello, the function will be called and "Hello world!" will be displayed.
@@ -60,7 +60,7 @@ Route::get('/user/{username}', function($username) {
 
 ```php
 Route::get('/posts/{idpost}/comments/{idcomment}', function($idpost, $idcomment) {
-	echo "Comment " . $idcomment . " from the post " . $idpost;
+	return "Comment " . $idcomment . " from the post " . $idpost;
 });
 ```
 
@@ -82,7 +82,7 @@ use Harps\Controllers\Controller;
 class DefaultController extends Controller
 {
 	public static function ViewUserProfil($request) {
-		echo $request["username"];
+		return $request["username"];
 	}
 }
 ```
